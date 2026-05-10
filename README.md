@@ -1,7 +1,7 @@
-<<<<<<< HEAD
+
 # enterprise-bi-dashboard-app-repo
 A Python-based Enterprise Reporting and BI application that processes sales data, calculates KPIs, exports analytical reports, and generates an interactive dashboard for business decision-making.
-=======
+
 # Enterprise Reporting & Business Intelligence Application
 
 This Python application demonstrates a simplified enterprise reporting and BI workflow.
