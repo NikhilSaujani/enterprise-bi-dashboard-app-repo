@@ -1,0 +1,7 @@
+kpi,value,description
+total_sales,911059.6799999999,Total sales revenue for the reporting period
+total_orders,390.0,Total number of orders processed
+average_order_value,2336.050461538461,Average revenue per order
+gross_margin_pct,39.52790557035737,Gross margin percentage
+sales_growth_30d,5.887365537306533,Sales growth compared with the prior 30-day period
+repeat_customer_rate,293.93939393939394,Repeat customer rate among all buyers
